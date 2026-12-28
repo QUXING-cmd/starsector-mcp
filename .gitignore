@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.local/
+*.local.json
+*.log
+*.tgz
+.env
+coverage/
+releases/
+.env.*
+!.env.example
+.codex/
+*.log.*
+*.key
+*.pem
+*.zip

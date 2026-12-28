@@ -1,0 +1,55 @@
+{
+  "name": "starsector-mcp",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Offline, read-only Starsector mod development knowledge tools for MCP",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "starsector-mcp": "dist/mcp/server.js"
+  },
+  "engines": {
+    "node": ">=22.14"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/mcp/server.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "check:local": "npm run build && node test/local.mjs",
+    "check:codex": "npm run build && node test/codex.mjs",
+    "format": "prettier --write src test eval",
+    "format:check": "prettier --check src test eval",
+    "audit:kb": "node dist/cli/audit.js",
+    "check:data": "npm run build && node test/data-local.mjs",
+    "cache:rebuild": "node dist/cli/rebuild.js",
+    "exam": "npm run build && node eval/bench.mjs",
+    "bundle": "npm run build && python -B tools/bundle.py",
+    "perf": "npm run build && node test/perf.mjs",
+    "check:release": "node test/release.mjs",
+    "check:m5": "npm run build && node test/m5-local.mjs",
+    "check:m6": "npm run build && node test/m6-local.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "iconv-lite": "0.7.3",
+    "tree-sitter-java": "0.23.5",
+    "web-tree-sitter": "0.27.3",
+    "yauzl": "3.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/yauzl": "3.4.0",
+    "prettier": "3.5.3",
+    "typescript": "~5.9.3"
+  },
+  "author": "QUXING-cmd",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QUXING-cmd/starsector-mcp.git"
+  },
+  "homepage": "https://github.com/QUXING-cmd/starsector-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/QUXING-cmd/starsector-mcp/issues"
+  }
+}

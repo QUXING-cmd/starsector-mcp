@@ -1,0 +1,5 @@
+# 盾快满时怎样统计折后伤害与盈辉
+先区分伤害修正与实际结算。DamageListener.reportDamageApplied 收到 ApplyDamageResultAPI，DamageTakenModifier.modifyDamageTaken 可用于记录受击前状态。
+查证路径　核对 getDamageToShields、getOverMaxDamageToShields、getDamageToHull 与 getTotalDamageToArmor。方法名本身无法证明盾伤单位与实际幅能增量一致。
+项目规则　如果需要按盾实际吸收产生的幅能计数，比较伤害前后幅能差，考虑剩余容量和溢出。将无快照分支和重复通知单独处理。不要把这一算法当作引擎保证。
+待实测　盾接近上限时的单发、同帧双炮及没有快照时的结果。记录命中来源、前后幅能、伤害结果与实际资源增量。已挂载源码时用 ss_api 的 members 模式核对 ApplyDamageResultAPI。

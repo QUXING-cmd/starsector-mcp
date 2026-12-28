@@ -1,0 +1,5 @@
+{
+  "variantId": "demo_dawn_standard",
+  "hullId": "demo_dawn",
+  "weaponGroups": [{ "weapons": { "PORT": "demo_lamp", "STARBOARD": "demo_lamp" } }]
+}

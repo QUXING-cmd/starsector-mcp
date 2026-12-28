@@ -1,0 +1,19 @@
+{
+  "projects": [
+    {
+      "key": "workshop",
+      "root": "./demo",
+      "data": true,
+      "javaRoots": ["src"],
+      "evidence": [
+        {
+          "topic": "ids",
+          "title": "示例装配 Dawn",
+          "path": "data/variants/demo_dawn.variant",
+          "anchor": "\"variantId\"",
+          "radius": 4
+        }
+      ]
+    }
+  ]
+}

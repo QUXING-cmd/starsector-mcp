@@ -1,0 +1,6 @@
+{
+  "id":"demo_lamp",
+  "type":ENERGY, # 未加引号的枚举
+  "projectileSpecId":"demo_flash",
+  "everyFrameEffect":"demo.Beacon",
+}

@@ -1,0 +1,3 @@
+id,trigger,conditions,script,text,options,notes
+dawn_start,OpenPort,$port.ready,FireBest DawnOffer,,,
+dawn_offer,DawnOffer,$port.ready,OpenDawnJob,,,
